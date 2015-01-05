@@ -1,5 +1,3 @@
-##Types of Web Literacy Clubs
-
 So far, we've identified four types of Web Literacy clubs. If you’re not affiliated with an organization, then yours is probably a ‘Community Club’. 
 
 <img src="https://i.imgur.com/CH6ymBW.png" alt="Webmaker Clubs" width="100%">
