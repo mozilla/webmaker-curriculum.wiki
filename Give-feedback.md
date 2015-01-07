@@ -1,0 +1,3 @@
+**Filing Issues** - We would love to have people filing issues against the content found in this repo. Tell us what you did differently, what you liked, what you didn't like, etc...
+
+**Why remixable curriculum**
