@@ -6,11 +6,7 @@ Welcome to the Web Literacy Club curriculum wiki! In 2015, Mozilla is working wi
 
 There will be a number of different kinds of clubs, all of which require initial guidance. The draft of a curriculum arc for clubs can be found in this Github Repo.
 
-Our original curriculum arc looked like the image below. **We're currently working on a new arc!**
-
-<img src="https://i.imgur.com/5zHxJkb.png" alt="Curriculum arc" width="100%">
-
-These wiki pages are to help you use this github repo to make your own Web Literacy Club. We'll include curriculum as well as planning and recording stuff that doesn't fit well elsewhere. [This page on the Mozilla wiki](https://wiki.mozilla.org/Webmaker/2015/Mentors/Clubs) has more information about the Web Literacy Clubs initiative.
+These wiki pages are to help you use this github repo to make your own Web Literacy Club. We'll include curriculum as well as planning and recording stuff that doesn't fit well elsewhere. [This page on the Mozilla wiki](https://wiki.mozilla.org/Webmaker/2015/Mentors/Clubs) has more information about the Web Literacy Clubs initiative. If you're interested in creating your own learning objectives rather than using the ones provided, you may find [this](http://ccoe.rbhs.rutgers.edu/forms/EffectiveUseofLearningObjectives.pdf) useful.
 
 ##Introduction
 
