@@ -20,19 +20,19 @@ You can (and probably should) have multiple learning objectives for each session
 * Mozilla's pedagogy (theory of learning) is _learning by making/doing_ so ensure your learners have opportunities to apply their knowledge and understanding. 
 
 ### Action verbs
-Think about what you want your learners to achieve in the session. What kind of learning is it?
+Think about what you want your learners to achieve in the session. What kind of learning is it? [Bloom's Taxonomy](https://en.wikipedia.org/wiki/Bloom%27s_taxonomy) can be a helpful guide:
 
 ![Bloom's Taxonomy](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/BloomsCognitiveDomain.svg/653px-BloomsCognitiveDomain.svg.png)
 
 It can be useful to use 'action verbs' to focus attention on the type of learning you want. Here are some useful ones you may want to use when crafting your learning objectives:
 
-**Remember / Understand**
+#### Remember / Understand
 Associate, Compare, Contrast, Define, Describe, Differentiate, Distinguish, Identify, Indicate, List, Name, Paraphrase, Recognize, Repeat, Restate, Review, Show, State, Summarize, Tell 
 
-**Apply**
+#### Apply
 Calculate, Demonstrate, Draw, Employ, Estimate, Give example, Illustrate, Locate, Measure, Operate, Perform, Prescribe, Record, Set up, Sketch, Solve, Trace, Use 
 
-**Analyze / Evaluate / Create**
+#### Analyze / Evaluate / Create
 Advocate, Analyze, Assess, Challenge, Compose, Conclude, Construct, Create, Critique, Debate, Decide
 Defend, Derive, Design, Evaluate, Formulate, Infer, Judge, Organize, Plan, Propose, Rank, Recommend, Select, Suggest 
 
