@@ -1,0 +1,1 @@
+Have thoughts on this? Join our [community forum](http://discourse.webmaker.org)! (you may find the discussion threads in the [Clubs section](http://discourse.webmaker.org/category/clubs) of most use.
