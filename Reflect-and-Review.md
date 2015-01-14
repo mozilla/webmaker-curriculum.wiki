@@ -15,3 +15,5 @@ Sometimes, learning activities can seem a little random and disconnected. They c
 * Ask the same question(s) at the start and the end of the session. If the answers are deeper and show more understanding the second time around, then learning has taken place.
 * Review the learning objectives from the session. Have we met them? How have we done that?
 * Prepare a quiz to ask at the end of the session. This could be multiple choice and/or it could be done individually, in pairs, or in teams. 
+
+[Have thoughts on this? Join our community forum!](http://discourse.webmaker.org/)
