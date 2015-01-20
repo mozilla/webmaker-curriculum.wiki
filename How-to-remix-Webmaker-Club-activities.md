@@ -17,9 +17,9 @@ There are many ways to create your first remix. Let's use the example of the [Re
 * Sign into your [GitHub account](https://github.com/join)
 * Navigate to the new repository created
 * Make changes:
-** Through the web interface
-** By using the downloadble app
-** Using the command line
+   * Through the web interface
+   * By using the downloadble app
+   * Using the command line
 
 *The advantages of using this approach including your remix being available to online, and others being able to see your remix of the original!*
 
