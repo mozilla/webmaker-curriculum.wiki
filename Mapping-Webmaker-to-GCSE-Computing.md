@@ -18,10 +18,8 @@ This wiki page aims to quickly map some of the curriculum elements to Webmaker t
 
 [OCR AQA GSCE spec](http://www.ocr.org.uk/Images/72936-specification.pdf)
 
-  
 [Overview inc past papers ](http://www.ocr.org.uk/qualifications/gcse-computing-j275-from-2012/)
 
-  
   
 ## Computing Fundamentals / Theory / Exam
 
@@ -35,23 +33,25 @@ Tables with links are tricky to make user friendly here so moving to gdocs.]( ht
 
 ## Controlled Assessments
 
-### AQA computer gaming(
-.. 
-create a start up screen, user instructions, control characters, user interaction (type, drag + drop, click on areas for answers, scoring system
-Use javascript, html & css. 
+This section outlines tools and activities that could be developed into kits to complete specific controlled assessments. 
 
-to create webforms 
+### [AQA: 4512/1 Practical Programming - Computer gaming application](http://filestore.aqa.org.uk/subjects/AQA-GCSE-COMPSCI-W-SCA2.PDF)
+ 
+**Summary:** create a start up screen, user instructions, control characters, user interaction (type, drag + drop, click on areas for answers, scoring system
 
-May need to use cookies or a sqlite db or similar external text file. 
+**Tools and activities:** Use thimble (Javascript, html & css) to create webforms, and output to the browser page.  
+
+**Comments:** May need to use cookies or a sqlite db or similar external text file. 
 http://stackoverflow.com/questions/5244471/sqlite-database-in-javascript-locally
 
 
+### OCR Unit A453 - Programming project.
 
-OCR Unit A453 - Programming project.
-Tasks 2 and 3 - involve Password checking and setting a  High score element.
-Use of webforms for password validation and DOM manipulation to return errors. 
+**Summary:**  Tasks 2 and 3 - involve Password checking and setting a  High score element.
 
-Can use cookies for Task 3 and high score element
+**Tools and activities:** Use of webforms for password validation and DOM manipulation to return errors. 
+
+**Comments:** Can use cookies for Task 3 to keep a track of the high score element.
 
 
  
