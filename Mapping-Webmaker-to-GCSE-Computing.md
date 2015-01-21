@@ -76,7 +76,7 @@ OCR
 </td></tr>
 
 <tr><td>Explain the importance of HTML and its derivatives as a standard for the creation of web pages
-</td><td>  [HTML Cheat sheet](https://mozteach.makes.org/thimble/html-cheatsheet) HTML Cheat sheet
+</td><td>  <a href="https://mozteach.makes.org/thimble/html-cheatsheet">  HTML Cheat sheet</a>
 </td><td> [X ray Googles](https://goggles.webmaker.org/)  | [Thimble](https://thimble.webmaker.org/)  
 </td></tr>
 
