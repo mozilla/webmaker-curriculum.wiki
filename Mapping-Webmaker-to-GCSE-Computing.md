@@ -31,6 +31,3 @@ OCR
 Input here --> [
 Tables with links are tricky to make user friendly here so moving to gdocs.]( https://docs.google.com/document/d/1puRpCq5RxMQNegLf7Kh_gtvaebwYAPvULSdA4gIKEpQ/edit#)
  
-
-
-https://docs.google.com/document/d/1puRpCq5RxMQNegLf7Kh_gtvaebwYAPvULSdA4gIKEpQ/edit#
