@@ -8,9 +8,9 @@ There are also **pre & post questionnaires** for you and your learners to comple
 
 Once you've tested both activities, we'll wrap up with a **reflection**. 
 
-On **[date]** we'll have a call to check in with everyone. 
+On **[date]** we'll have a call to check in with everyone. **Email mozteach@mozillafoundation.org** at any time if you have questions or suggestions. 
 
-As always, we welcome your feedback to make this process better and work for you! **Email mozteach@mozillafoundation.org** at any time if you have questions or suggestions. 
+As always, we welcome your feedback to make this process better and work for you! 
 
 <h3> 1. Reading for the Web </h3>
 
