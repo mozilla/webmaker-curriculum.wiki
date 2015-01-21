@@ -1,5 +1,3 @@
-*(coming soon!)*
-
 <h1> Welcome to Club Testing! </h1>
 
 Thanks for joining us in testing the curriculum for local web literacy clubs. Below you'll find the activities we'll test and some info on the process.
@@ -36,6 +34,8 @@ Testing from Jan. 28 - Feb. 11. Check-in call on [date] and reflection call on [
 
 <h4> 1.c. Reflection </h4>
 
-<a href="">Share your reflection</a> about the testing process and the activities. Includes discussion prompts. 
+<ul>
+<li><a href="">Share your reflection</a> about the testing process and the activities. </li>
+</ul>
 
 See [Issue #120](https://github.com/mozilla/webmaker-curriculum/issues/120) for discussion.
