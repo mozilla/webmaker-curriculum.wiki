@@ -14,9 +14,9 @@ As always, we welcome your feedback to make this process better and work for you
 
 <h3> 1. Reading for the Web </h3>
 
-Testing from **Jan. 28 - Feb. 11.** Check-in call on [date] and reflection call on [date].
+We're testing this module between **Jan. 28 - Feb. 11.** Check-in call on [date] and reflection call on [date].
 
-<h4> 1.a. Kraken the Code  </h4>
+<h4> 1.a. Kraken the Code (online activity)</h4>
 
 <ul>
 <li> Pre-questionnaire <a href="">for mentor </a> and <a href="">for learners</a></li>
@@ -24,7 +24,7 @@ Testing from **Jan. 28 - Feb. 11.** Check-in call on [date] and reflection call 
 <li> Post-questionnaire <a href="">for mentor </a> and <a href="">for learners</a></li>
 </ul>
 
-<h4> 1.b. Ping Kong </h4>
+<h4> 1.b. Ping Kong (offline activity)</h4>
 
 <ul>
 <li> Pre-questionnaire <a href="">for mentor </a> and <a href="">for learners</a></li>
@@ -38,4 +38,4 @@ Testing from **Jan. 28 - Feb. 11.** Check-in call on [date] and reflection call 
 <li><a href="">Share your reflection</a> about the testing process and the activities. </li>
 </ul>
 
-See [Issue #120](https://github.com/mozilla/webmaker-curriculum/issues/120) for discussion.
+*See [Issue #120](https://github.com/mozilla/webmaker-curriculum/issues/120) for discussion.*
