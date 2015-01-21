@@ -9,12 +9,12 @@ This wiki page aims to quickly map some of the curriculum elements to Webmaker t
 
 ## Curriculum / Exam Specs 
   
-AQA
+### AQA
 
 [AQA GSCE spec](http://filestore.aqa.org.uk/subjects/AQA-GCSE-COMPSCI-W-SP.PDF)
 
   
-OCR 
+### OCR 
 
 [OCR AQA GSCE spec](http://www.ocr.org.uk/Images/72936-specification.pdf)
 
@@ -30,4 +30,28 @@ OCR
 
 Input here --> [
 Tables with links are tricky to make user friendly here so moving to gdocs.]( https://docs.google.com/document/d/1puRpCq5RxMQNegLf7Kh_gtvaebwYAPvULSdA4gIKEpQ/edit#)
+
+
+
+## Controlled Assessments
+
+### AQA computer gaming(
+.. 
+create a start up screen, user instructions, control characters, user interaction (type, drag + drop, click on areas for answers, scoring system
+Use javascript, html & css. 
+
+to create webforms 
+
+May need to use cookies or a sqlite db or similar external text file. 
+http://stackoverflow.com/questions/5244471/sqlite-database-in-javascript-locally
+
+
+
+OCR Unit A453 - Programming project.
+Tasks 2 and 3 - involve Password checking and setting a  High score element.
+Use of webforms for password validation and DOM manipulation to return errors. 
+
+Can use cookies for Task 3 and high score element
+
+
  
