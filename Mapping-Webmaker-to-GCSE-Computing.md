@@ -7,7 +7,7 @@ Browser-based coding is not only descriptive, it can be used to teach all of the
 
 This wiki page aims to quickly map some of the curriculum elements to Webmaker tools and existing activities.   
 
-# Curriculum / Exam Specs 
+## Curriculum / Exam Specs 
   
 AQA
 
@@ -23,11 +23,10 @@ OCR
 
   
   
-Computing Fundamentals / Theory / Exam
+## Computing Fundamentals / Theory / Exam
 
-**  
- 
-Networks
+
+### Networks
 
   
 <table><tbody><tr><td>Curriculum Content
@@ -49,5 +48,53 @@ Networks
 </td><td>  
 </td><td>  
 </td></tr></tbody></table>
+
+### Internet
+
   
-**  
+<table><tbody><tr><td>Curriculum Content
+
+</td><td>Suggested Activities
+
+</td><td>Notes / Links
+
+</td></tr>
+
+<tr><td>Describe the nature of the Internet as a worldwide collection of computer networks
+</td><td>  
+</td><td>  
+</td></tr>
+
+<tr><td>Describe the hardware needed to connect to the Internet including modems, routers etc
+</td><td>  
+</td><td>  
+</td></tr>
+
+<tr><td>Explain the need for IP addressing of resources on the Internet and how this can be facilitated by the role of DNS servers
+</td><td>  
+</td><td>  
+</td></tr>
+
+<tr><td>Explain the importance of HTML and its derivatives as a standard for the creation of web pages
+</td><td>  
+</td><td>  
+</td></tr>
+
+<tr><td>Describe common file standards associated with the Internet such as JPG, GIF, PDF, MP3, MPEG
+</td><td>  
+</td><td>  
+</td></tr>
+
+<tr><td>Explain the importance of compressing files that are transmitted via the Internet
+</td><td>  
+</td><td>  
+</td></tr>
+
+<tr><td>Describe the differences between lossy and lossless compression
+</td><td>  
+</td><td>  
+</td></tr>
+
+
+
+</tbody></table>
