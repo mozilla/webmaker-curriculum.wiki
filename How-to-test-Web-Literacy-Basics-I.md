@@ -8,13 +8,13 @@ There are also **pre & post questionnaires** for you and your learners to comple
 
 Once you've tested both activities, we'll wrap up with a **reflection**. 
 
-On [date] we'll have a call to check in with everyone. 
+On **[date]** we'll have a call to check in with everyone. 
 
-As always, we welcome your feedback to make this process better and work for you!
+As always, we welcome your feedback to make this process better and work for you! **Email mozteach@mozillafoundation.org** at any time if you have questions or suggestions. 
 
 <h3> 1. Reading for the Web </h3>
 
-Testing from Jan. 28 - Feb. 11. Check-in call on [date] and reflection call on [date].
+Testing from **Jan. 28 - Feb. 11.** Check-in call on [date] and reflection call on [date].
 
 <h4> 1.a. Kraken the Code  </h4>
 
