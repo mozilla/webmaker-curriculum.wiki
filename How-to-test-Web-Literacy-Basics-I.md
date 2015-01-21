@@ -6,7 +6,9 @@ Thanks for joining us in testing the curriculum for local web literacy clubs. Be
 
 We recommend **45min.** to teach each activity. 
 
-There are also **pre & post questionnaires** for you and your learners to complete for each activity. The testing wraps up with a **reflection**.
+There are also **pre & post questionnaires** for you and your learners to complete for each activity. We recommend **5-10min. for each questionnaire.** 
+
+Once you've tested both activities, we'll wrap up with a **reflection**.
 
 As always, we welcome your feedback to make this process better and work for you!
 
