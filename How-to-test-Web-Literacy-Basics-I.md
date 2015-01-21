@@ -21,6 +21,7 @@ We're testing this module between **Jan. 28 - Feb. 11.** Check-in call on [date]
 <h4>Activity A: Kraken the Code (online)</h4>
 
 <ul>
+<li> Do the activity yourself. </li>
 <li> Pre-questionnaire <a href="">for mentor </a> and <a href="">for learners</a></li>
 <li> <a href="http://mozilla.github.io/webmaker-curriculum/WebLiteracyBasics-I/session01-credibility.html">Activity</a></li>
 <li> Post-questionnaire <a href="">for mentor </a> and <a href="">for learners</a></li>
@@ -29,6 +30,7 @@ We're testing this module between **Jan. 28 - Feb. 11.** Check-in call on [date]
 <h4>Activity B: Ping Kong (offline)</h4>
 
 <ul>
+<li> Do the activity yourself. </li>
 <li> Pre-questionnaire <a href="">for mentor </a> and <a href="">for learners</a></li>
 <li> <a href="https://mousemeredith.makes.org/thimble/LTE0NDMxNjgyNTY=/ping-kong-activity">Activity</a></li>
 <li> Post-questionnaire <a href="">for mentor </a> and <a href="">for learners</a></li>
