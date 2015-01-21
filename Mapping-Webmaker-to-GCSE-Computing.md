@@ -76,8 +76,8 @@ OCR
 </td></tr>
 
 <tr><td>Explain the importance of HTML and its derivatives as a standard for the creation of web pages
-</td><td>  
-</td><td>  
+</td><td>   | [HTML Cheat sheet] (https://mozteach.makes.org/thimble/html-cheatsheet) | 
+</td><td> [X ray Googles] (https://goggles.webmaker.org/)  | [Thimble] (https://thimble.webmaker.org/)  
 </td></tr>
 
 <tr><td>Describe common file standards associated with the Internet such as JPG, GIF, PDF, MP3, MPEG
