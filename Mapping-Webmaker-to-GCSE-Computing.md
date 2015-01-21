@@ -1,25 +1,17 @@
 **
-# Useful things to do 
+# Introduction
   
+In the UK a new GSCE qualification is being taught in Computing / Computer Science. Using Webmaker resources can be perfect for teaching elements of the curriculum in after school clubs and in class. 
 
-* Map exam specs to areas of work already made. To start create simple  table linking theory, with possible and existing activities to do in the browser. 
+Browser-based coding is not only descriptive, it can be used to teach all of the programming concepts in the curriculum via javascript. Beyond this, Webmaker resources also provide a large range of activities to create engaging ways of exploring digital literacy strands of the curriculum. 
 
-
-* Make more detailed table for each Controlled Assessment and links to possible tech to use. 
-
-
-* Link to other areas of resources on FLOSS Manuals and other open resources
-
-
-
-  
-  
+This wiki page aims to quickly map some of the curriculum elements to Webmaker tools and existing activities.   
 
 # Curriculum / Exam Specs 
   
 AQA
 
-[http://filestore.aqa.org.uk/subjects/AQA-GCSE-COMPSCI-W-SP.PDF](http://filestore.aqa.org.uk/subjects/AQA-GCSE-COMPSCI-W-SP.PDF)
+[http://filestore.aqa.org.uk/subjts/AQA-GCSE-COMPSCI-W-SP.PDF](http://filestore.aqa.org.uk/subjects/AQA-GCSE-COMPSCI-W-SP.PDF)
 
   
 OCR 
