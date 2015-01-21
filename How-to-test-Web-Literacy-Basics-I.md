@@ -1,6 +1,6 @@
 <h1> Welcome to Club Testing! </h1>
 
-Thanks for joining us in testing the curriculum for local web literacy clubs. Below you'll find the activities we'll test and some info on the process.
+Thanks for joining us in testing the curriculum for local Webmaker clubs. Below you'll find the activities we'll test and some info on the process.
 
 We recommend **45min.** to teach each activity. 
 
@@ -11,6 +11,8 @@ Once you've tested both activities, we'll wrap up with a **reflection**.
 On **[date]** we'll have a call to check in with everyone. **Email mozteach@mozillafoundation.org** at any time if you have questions or suggestions. 
 
 As always, we welcome your feedback to make this process better and work for you! 
+
+-----
 
 <h3>Web Literacy Basics I</h3>
 
@@ -37,5 +39,7 @@ We're testing this module between **Jan. 28 - Feb. 11.** Check-in call on [date]
 <ul>
 <li><a href="">Share your reflection</a> about the testing process and the activities. </li>
 </ul>
+
+-----
 
 *See [Issue #120](https://github.com/mozilla/webmaker-curriculum/issues/120) for discussion.*
