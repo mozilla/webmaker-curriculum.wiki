@@ -8,13 +8,15 @@ We recommend **45min.** to teach each activity.
 
 There are also **pre & post questionnaires** for you and your learners to complete for each activity. We recommend **5-10min. for each questionnaire.** 
 
-Once you've tested both activities, we'll wrap up with a **reflection**.
+Once you've tested both activities, we'll wrap up with a **reflection**. 
+
+On [date] we'll have a call to check in with everyone. 
 
 As always, we welcome your feedback to make this process better and work for you!
 
 <h3> 1. Reading for the Web </h3>
 
-Testing from Jan. 28 - Feb. 11. 
+Testing from Jan. 28 - Feb. 11. Check-in call on [date] and reflection call on [date].
 
 <h4> Kraken the Code  </h4>
 
@@ -34,6 +36,6 @@ Testing from Jan. 28 - Feb. 11.
 
 <h4> Reflection </h4>
 
-Discourse link
+<a href="">Share your reflection</a> about the testing process and the activities. Includes discussion prompts. 
 
 See [Issue #120](https://github.com/mozilla/webmaker-curriculum/issues/120) for discussion.
