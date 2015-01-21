@@ -12,15 +12,15 @@ Once you've tested both activities, we'll wrap up with a **reflection**.
 
 As always, we welcome your feedback to make this process better and work for you!
 
-<h2> Module 1: Web Literacy Basics</h2>
+<h3> 1. Reading for the Web </h3>
 
-<h3> 1.1 Reading for the Web </h3>
+Testing from Jan. 28 - Feb. 11. 
 
 <h4> Kraken the Code  </h4>
 
 <ul>
 <li> Pre-questionnaire <a href="">for mentor </a> and <a href="">for learners</a></li>
-<li> Activity (45min)</li>
+<li> Activity</li>
 <li> Post-questionnaire <a href="">for mentor </a> and <a href="">for learners</a></li>
 </ul>
 
@@ -28,7 +28,7 @@ As always, we welcome your feedback to make this process better and work for you
 
 <ul>
 <li> Pre-questionnaire <a href="">for mentor </a> and <a href="">for learners</a></li>
-<li> Activity (45min)</li>
+<li> Activity</li>
 <li> Post-questionnaire <a href="">for mentor </a> and <a href="">for learners</a></li>
 </ul>
 
