@@ -28,22 +28,22 @@ It can be useful to use 'action verbs' to focus attention on the type of learnin
 #### Remember / Understand
 Associate, Compare, Contrast, Define, Describe, Differentiate, Distinguish, Identify, Indicate, List, Name, Paraphrase, Recognize, Repeat, Restate, Review, Show, State, Summarize, Tell 
 
-**Example:** Compare and contrast information found using multiple searches
+**Example:** Compare and contrast information found using multiple searches.
 
 -----
 
 #### Apply
 Calculate, Demonstrate, Draw, Employ, Estimate, Give example, Illustrate, Locate, Measure, Operate, Perform, Prescribe, Record, Set up, Sketch, Solve, Trace, Use 
 
-**Example:** "Locate relevant information by using search engines"
+**Example:** Locate relevant information by using search engines.
 
 -----
 
 #### Analyze / Evaluate / Create
-Advocate, Analyze, Assess, Challenge, Compose, Conclude, Construct, Create, Critique, Debate, Decide
+Advocate, Analyze, Assess, Challenge, Compose, Conclude, Construct, Create, Critique, Debate, Decide,
 Defend, Derive, Design, Evaluate, Formulate, Infer, Judge, Organize, Plan, Propose, Rank, Recommend, Select, Suggest 
 
-**Example:** "Decide on the trustworthiness of information by identifying key indicators"
+**Example:** Decide on the trustworthiness of information by identifying key indicators.
 
 -----
 
