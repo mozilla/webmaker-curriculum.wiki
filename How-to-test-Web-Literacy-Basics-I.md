@@ -34,10 +34,10 @@ We're testing this module between **Jan. 28 - Feb. 11.** Check-in call on [date]
 <li> Post-questionnaire <a href="">for mentor </a> and <a href="">for learners</a></li>
 </ul>
 
-<h4> 1.c. Reflection </h4>
+<h4>Reflection </h4>
 
 <ul>
-<li><a href="">Share your reflection</a> about the testing process and the activities. </li>
+<li><a href="#">Share your reflection</a> about the testing process and the activities. </li>
 </ul>
 
 -----
