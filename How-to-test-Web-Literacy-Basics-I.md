@@ -19,17 +19,17 @@ As always, we welcome your feedback to make this process better and work for you
 <h4> Kraken the Code  </h4>
 
 <ul>
-<li> Pre-questionnaire</li>
+<li> Pre-questionnaire <a href="">for mentor </a> and <a href="">for learners</a></li>
 <li> Activity (45min)</li>
-<li> Post-questionnaire</li>
+<li> Post-questionnaire <a href="">for mentor </a> and <a href="">for learners</a></li>
 </ul>
 
-<h4> Zero Search Hunt & Ping Kong </h4>
+<h4> Ping Kong </h4>
 
 <ul>
-<li> Pre-questionnaire</li>
+<li> Pre-questionnaire <a href="">for mentor </a> and <a href="">for learners</a></li>
 <li> Activity (45min)</li>
-<li> Post-questionnaire</li>
+<li> Post-questionnaire <a href="">for mentor </a> and <a href="">for learners</a></li>
 </ul>
 
 <h4> Reflection </h4>
