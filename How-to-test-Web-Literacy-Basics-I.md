@@ -18,7 +18,7 @@ As always, we welcome your feedback to make this process better and work for you
 
 Testing from Jan. 28 - Feb. 11. Check-in call on [date] and reflection call on [date].
 
-<h4> Kraken the Code  </h4>
+<h4> 1.a. Kraken the Code  </h4>
 
 <ul>
 <li> Pre-questionnaire <a href="">for mentor </a> and <a href="">for learners</a></li>
@@ -26,7 +26,7 @@ Testing from Jan. 28 - Feb. 11. Check-in call on [date] and reflection call on [
 <li> Post-questionnaire <a href="">for mentor </a> and <a href="">for learners</a></li>
 </ul>
 
-<h4> Ping Kong </h4>
+<h4> 1.b. Ping Kong </h4>
 
 <ul>
 <li> Pre-questionnaire <a href="">for mentor </a> and <a href="">for learners</a></li>
@@ -34,7 +34,7 @@ Testing from Jan. 28 - Feb. 11. Check-in call on [date] and reflection call on [
 <li> Post-questionnaire <a href="">for mentor </a> and <a href="">for learners</a></li>
 </ul>
 
-<h4> Reflection </h4>
+<h4> 1.c. Reflection </h4>
 
 <a href="">Share your reflection</a> about the testing process and the activities. Includes discussion prompts. 
 
