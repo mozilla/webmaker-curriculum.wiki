@@ -1,7 +1,7 @@
 
 # Introduction
   
-In the UK a new GCSEE qualification is being taught in Computing / Computer Science. [Webmaker resources](https://webmaker.org/resources), including the new [curriculum](https://mozilla.github.io/webmaker-curriculum/index.html), are perfect for teaching elements of the curriculum in after school clubs and in class. 
+In the UK a new GCSE qualification is being taught in Computing / Computer Science. [Webmaker resources](https://webmaker.org/resources), including the new [curriculum](https://mozilla.github.io/webmaker-curriculum/index.html), are perfect for teaching elements of the curriculum in after school clubs and in class. 
 
 Browser-based coding is not only descriptive, it can be used to teach all of the programming concepts in the curriculum via Javascript. Beyond this, Webmaker resources also provide a large range of activities to create engaging ways of exploring digital literacy strands of the curriculum. 
 
