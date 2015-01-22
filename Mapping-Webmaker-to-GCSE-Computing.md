@@ -1,3 +1,4 @@
+Discussion: [GitHub issue](https://github.com/mozilla/webmaker-curriculum/issues/123) / [#TeachTheWeb forum](http://discourse.webmaker.org/t/mapping-webmaker-to-the-gcse-computing-curriculum/1150)
 
 # Introduction
   
