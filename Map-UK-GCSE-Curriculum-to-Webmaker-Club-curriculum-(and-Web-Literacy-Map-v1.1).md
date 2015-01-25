@@ -90,5 +90,14 @@ _Development, testing and evaluation_
 
 **Summary:** Web based enquiry, Practical investigations with online resources, Further web based enquiry, Contact with IT professionals / use industry publications
 
+**What candidates should be able to do:**
+ 
+_Practical activity_
+
+* plan and carry out a practical investigation of a topic
+* use practical skills effectively and efficiently to develop solutions to problems
+* test their solutions
+* evaluate and modify these solutions in light of test results.
+
 **Tools and activities:** CF relevant Web literacy skills
  
