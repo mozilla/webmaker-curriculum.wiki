@@ -14,12 +14,13 @@ This wiki page aims to quickly map some of the curriculum elements to Webmaker t
 
 [AQA GSCE spec](http://filestore.aqa.org.uk/subjects/AQA-GCSE-COMPSCI-W-SP.PDF)
 
+[AQA GCSE Overview inc past papers ](http://www.aqa.org.uk/subjects/ict-and-computer-science/gcse/computer-science-4512)
   
 ### OCR 
 
-[OCR AQA GSCE spec](http://www.ocr.org.uk/Images/72936-specification.pdf)
+[OCR GSCE spec](http://www.ocr.org.uk/Images/72936-specification.pdf)
 
-[Overview inc past papers ](http://www.ocr.org.uk/qualifications/gcse-computing-j275-from-2012/)
+[OCR GCSE Overview inc past papers ](http://www.ocr.org.uk/qualifications/gcse-computing-j275-from-2012/)
 
   
 ## Computing Fundamentals / Theory / Exam
