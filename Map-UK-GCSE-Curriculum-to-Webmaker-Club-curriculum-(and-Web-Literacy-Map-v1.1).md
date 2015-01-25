@@ -58,6 +58,7 @@ http://stackoverflow.com/questions/5244471/sqlite-database-in-javascript-locally
 ### [ J275 OCR Unit A453 - Programming project ](http://www.ocr.org.uk/Images/81943-unit-a453-programming-project-controlled-specimen.pdf)
 
 **Summary:**  Tasks 2 and 3 - involve Password checking and setting a  High score element.
+There's a link to a suggested 11 hour [Scheme of work here](http://www.ocr.org.uk/Images/75836-unit-a453-programming-project-sample-scheme-of-work-and-lesson-plan-booklet.doc). 
 
 **What candidates should be able to do:**
  
@@ -84,7 +85,7 @@ _Development, testing and evaluation_
 **Tools and activities:** Use of webforms for password validation and DOM manipulation to return errors. 
 
 **Comments:** Can use cookies for Task 3 to keep a track of the high score element.
-
+Or if more is needed [OSFile](https://developer.mozilla.org/en-US/docs/Mozilla/JavaScript_code_modules/OSFile.jsm)
 
 ### [ J275 OCR Unit A452 - investigation](http://www.ocr.org.uk/Images/81942-unit-a452-current-trends-in-computing-controlled-specimen.pdf)
 
