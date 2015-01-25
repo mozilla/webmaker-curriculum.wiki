@@ -37,6 +37,16 @@ This section outlines tools and activities that could be developed into kits to 
 
 ### [AQA: 4512/1 Practical Programming - Computer gaming application](http://filestore.aqa.org.uk/subjects/AQA-GCSE-COMPSCI-W-SCA2.PDF)
  
+**Summary:** create a start up screen, user instructions, control characters, user interaction (type, drag + drop, click on areas for answers, scoring system. 
+[Aqa Computer Science specification at a glance](http://www.aqa.org.uk/subjects/ict-and-computer-science/gcse/computer-science-4512/spec-at-a-glance)
+
+**Tools and activities:** Use thimble (Javascript, html & css) to create webforms, and output to the browser page.  
+
+**Comments:** May need to use cookies or a sqlite db or similar external text file. 
+http://stackoverflow.com/questions/5244471/sqlite-database-in-javascript-locally
+
+### [AQA: 4512/1 Practical Programming - Computer gaming application](http://filestore.aqa.org.uk/subjects/AQA-GCSE-COMPSCI-W-SCA2.PDF)
+ 
 **Summary:** create a start up screen, user instructions, control characters, user interaction (type, drag + drop, click on areas for answers, scoring system
 
 **Tools and activities:** Use thimble (Javascript, html & css) to create webforms, and output to the browser page.  
