@@ -99,5 +99,16 @@ _Practical activity_
 * test their solutions
 * evaluate and modify these solutions in light of test results.
 
+_Effectiveness, efficience and technical understanding_
+
+* use suitable techniques to solve problem in efficient manner
+* show understanding of relevent concepts/terminoloty in their analysis 
+
+_Testing, evaluation and conclusions_
+
+* produce a clear report, apprasing evidence collected
+* show testing and justification of solution
+
+
 **Tools and activities:** CF relevant Web literacy skills
  
