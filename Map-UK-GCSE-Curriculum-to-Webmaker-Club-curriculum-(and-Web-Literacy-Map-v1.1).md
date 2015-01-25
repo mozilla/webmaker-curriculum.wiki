@@ -91,7 +91,7 @@ Or if more is needed [OSFile](https://developer.mozilla.org/en-US/docs/Mozilla/J
 
 **Summary:** Web based enquiry, Practical investigations with online resources, Further web based enquiry, Contact with IT professionals / use industry publications. 
 
-The only material for this unit seems to be related to the Little Man Computer scenario. 
+The only material for this unit publically available is related to the Little Man Computer scenario. The other two scenarios on OCR interchange are on Linux command line & MIT App Inventor. 
 
 **What candidates should be able to do:**
  
