@@ -61,7 +61,7 @@ http://stackoverflow.com/questions/5244471/sqlite-database-in-javascript-locally
 
 **What candidates should be able to do:**
  
-_Programming _
+_Programming_
 
 * identify and use variables, operators, inputs, outputs and assignments
 * Sequence; Conditionals; Iteration - ie - suitable loops including count and condition controlled loops
@@ -75,15 +75,11 @@ _Design_
 
 _Development, testing and evaluation_
 
-* develop a solution to the identified problem using a suitable programming language
-* demonstrate testing and refinement of the code during development
-* explain the solution using suitable annotation and evidence of development.
-* use a suitable test plan and data to test the function of the system
-* test the system against the success criteria
-* provide good evidence of test procedures
-(d)	 modify the system, if required, to meet success criteria where these are not met
-(e)	 evaluate the system against the success criteria to establish how successful, or otherwise,
-their implementation has been.
+* develop a solution using a suitable programming language
+* demonstrate testing and refinement of the code
+* explain the solution
+* use a suitable test plan, test the system, provide good evidence of test procedures
+* evaluate the system against the success criteria 
 
 **Tools and activities:** Use of webforms for password validation and DOM manipulation to return errors. 
 
