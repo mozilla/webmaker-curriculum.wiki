@@ -64,24 +64,26 @@ http://stackoverflow.com/questions/5244471/sqlite-database-in-javascript-locally
 _Programming _
 
 * identify and use variables, operators, inputs, outputs and assignments
-* understand and use the three basic programming constructs used to control the flow of a
-program: Sequence; Conditionals; Iteration
-* understand and use suitable loops including count and condition controlled loops
-* use different types of data including Boolean, string, integer and real appropriately in solutions
-to problems
-* understand and use basic string manipulation
+* Sequence; Conditionals; Iteration - ie - suitable loops including count and condition controlled loops
+* use different data types, understand and use basic string manipulation, user and understand arrays
 * understand and use basic file handling operations: open, read, write and close
-* define and use arrays as appropriate when solving problems.
 
 _Design_
 
-* analyse and identify the requirements for a solution to the problem
-* design suitable algorithms to represent the solution to a problem
-* design suitable input and output formats and navigation methods for their system
-* identify the data requirements for their system
+* identify the requirements for a solution to the problem, design suitable algorithms, design suitable input and output formats and navigation methods for their system
 * identify suitable variables and structures with appropriate validation for their system
-* identify test procedures to be used during and after development to check their system against
-the success criteria
+
+_Development, testing and evaluation_
+
+* develop a solution to the identified problem using a suitable programming language
+* demonstrate testing and refinement of the code during development
+* explain the solution using suitable annotation and evidence of development.
+* use a suitable test plan and data to test the function of the system
+* test the system against the success criteria
+* provide good evidence of test procedures
+(d)	 modify the system, if required, to meet success criteria where these are not met
+(e)	 evaluate the system against the success criteria to establish how successful, or otherwise,
+their implementation has been.
 
 **Tools and activities:** Use of webforms for password validation and DOM manipulation to return errors. 
 
