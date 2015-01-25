@@ -89,7 +89,9 @@ Or if more is needed [OSFile](https://developer.mozilla.org/en-US/docs/Mozilla/J
 
 ### [ J275 OCR Unit A452 - investigation](http://www.ocr.org.uk/Images/81942-unit-a452-current-trends-in-computing-controlled-specimen.pdf)
 
-**Summary:** Web based enquiry, Practical investigations with online resources, Further web based enquiry, Contact with IT professionals / use industry publications
+**Summary:** Web based enquiry, Practical investigations with online resources, Further web based enquiry, Contact with IT professionals / use industry publications. 
+
+The only material for this unit seems to be related to the Little Man Computer scenario. 
 
 **What candidates should be able to do:**
  
