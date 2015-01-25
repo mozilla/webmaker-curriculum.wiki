@@ -59,6 +59,30 @@ http://stackoverflow.com/questions/5244471/sqlite-database-in-javascript-locally
 
 **Summary:**  Tasks 2 and 3 - involve Password checking and setting a  High score element.
 
+**What candidates should be able to do:**
+ 
+_Programming _
+
+* identify and use variables, operators, inputs, outputs and assignments
+* understand and use the three basic programming constructs used to control the flow of a
+program: Sequence; Conditionals; Iteration
+* understand and use suitable loops including count and condition controlled loops
+* use different types of data including Boolean, string, integer and real appropriately in solutions
+to problems
+* understand and use basic string manipulation
+* understand and use basic file handling operations: open, read, write and close
+* define and use arrays as appropriate when solving problems.
+
+_Design_
+
+* analyse and identify the requirements for a solution to the problem
+* design suitable algorithms to represent the solution to a problem
+* design suitable input and output formats and navigation methods for their system
+* identify the data requirements for their system
+* identify suitable variables and structures with appropriate validation for their system
+* identify test procedures to be used during and after development to check their system against
+the success criteria
+
 **Tools and activities:** Use of webforms for password validation and DOM manipulation to return errors. 
 
 **Comments:** Can use cookies for Task 3 to keep a track of the high score element.
