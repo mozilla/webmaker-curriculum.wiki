@@ -55,9 +55,13 @@ http://stackoverflow.com/questions/5244471/sqlite-database-in-javascript-locally
 http://stackoverflow.com/questions/5244471/sqlite-database-in-javascript-locally
 
 
-### [ J275 OCR Unit A453 - Programming project ](http://www.ocr.org.uk/Images/81943-unit-a453-programming-project-controlled-specimen.pdf)
+###  J275 OCR Unit A453 - Programming project 
 
-**Summary:**  Tasks 2 and 3 - involve Password checking and setting a  High score element.
+**Summary:**  Different scenarios are available for 2015 on the OCR interchange, the tasks involve three subtasks. For the encryption task it involves a ceaser cypher, then a password encryption and double password encryption. There are three inter-related tasks around taking scores for a quiz and their representation. Another involves a speed check, vehicule registration checking and a aystem to send out a fine based on cross referencing. 
+
+[ J275 OCR Unit A453 - Programming project ](http://www.ocr.org.uk/Images/81943-unit-a453-programming-project-controlled-specimen.pdf)
+
+Tasks 2 and 3 - involve Password checking and setting a  High score element.
 There's a link to a suggested 11 hour [Scheme of work here](http://www.ocr.org.uk/Images/75836-unit-a453-programming-project-sample-scheme-of-work-and-lesson-plan-booklet.doc). 
 
 **What candidates should be able to do:**
