@@ -1,4 +1,4 @@
-_Please do add to and update this as a shared resource for the Webmaker community. If you've been confused by a term and now know what it means, this is the perfect place to explain it to others! Feel free to dump terms in the *To add:* section at the bottom of this page!_
+_Please do add to and update this as a shared resource for the Webmaker community. If you've been confused by a term and now know what it means, this is the perfect place to explain it to others! Feel free to dump terms in the **To add:** section at the bottom of this page!_
 
 -----
 
@@ -23,7 +23,7 @@ Within a network of computers, a hop is one part of the path a data [packet](#pa
 A packet of data is a formatted unit of data to be sent across a network. Packet-based networks are more efficient than bit-stream networks as packets can be shared among users. Each packet contains two types of data: control information and user data. An example of this would be the URL or IP address of a search engine _(the control information)_ and your search term _(the user data)_.
 
 ### Ping
-Users and software programs can send pings to *IP addresses* on a network. This can be used to judge the speed of a network connection, or to see whether the machine / website / resource at the IP address is currently available. A packet of data is sent between one *IP address* (normally the user's device) and another device on the network (normally a website). If this happens quickly, then the connection is said to have _low latency_. This is important for many types of realtime applications, including online games.
+Users and software programs can send a ping to an [IP address](#) on a network. This can be used to judge the speed of a network connection, or to see whether the machine / website / resource at the IP address is currently available. A packet of data is sent between one *IP address* (normally the user's device) and another device on the network (normally a website). If this happens quickly, then the connection is said to have _low latency_. This is important for many types of realtime applications, including online games.
 
 ### Remix
 A remix is when an existing artefact is taken and altered in some way. This can be done in a very subtle, barely noticeable way, such as when someone takes some text and changes a few words. It can also be done in a dramatic way, for example when several images are combined together using filters and other artistic techniques. Any kind of media can be remixed. Related: *Creative Commons licenses*.
