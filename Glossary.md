@@ -6,7 +6,10 @@ A command line (or 'command prompt') is in many respects the opposite of a Graph
 ### Creative Commons licenses
 Creative Commons licenses allow those creating digital artefacts to choose under what conditions their work can be remixed. There are different kinds of licenses, some more permissive and some more restrictive. An up-to-date list of these, along with a guided license chooser can be found at [creativecommons.org](http://creativecommons.org)
 
+### Domain Name System (DNS)
+
 ### Hop
+Within a network of computers, a hop is one part of the path a data [packet](#packet) takes between its source and destination. For example, a data packet may be sent from a computer to a router, on to the [ISP](#) and then to the [DNS](#) to be resolved into an [IP address](#). This happens every time a user types in the [URL](#) of a website and connects to the [web server](#) providing the resource. To see how many hops it takes to get from the source to the destination, a [traceroute](#) program can be used.
 
 ### Internet Service Provider (ISP)
 
@@ -21,11 +24,13 @@ A packet of data is a formatted unit of data to be sent across a network. Packet
 Users and software programs can send pings to *IP addresses* on a network. This can be used to judge the speed of a network connection, or to see whether the machine / website / resource at the IP address is currently available. A packet of data is sent between one *IP address* (normally the user's device) and another device on the network (normally a website). If this happens quickly, then the connection is said to have _low latency_. This is important for many types of realtime applications, including online games.
 
 ### Remix
-A remix is when an existing artefact is taken and altered in some wa. This can be done in a very subtle, barely noticeable way, such as when someone takes some text and changes a few words. It can also be done in a dramatic way, for example when several images are combined together using filters and other artistic techniques. Any kind of media can be remixed. Related: *Creative Commons licenses*.
+A remix is when an existing artefact is taken and altered in some way. This can be done in a very subtle, barely noticeable way, such as when someone takes some text and changes a few words. It can also be done in a dramatic way, for example when several images are combined together using filters and other artistic techniques. Any kind of media can be remixed. Related: *Creative Commons licenses*.
 
 ### Router
 
-### Trace Route
+### Traceroute
+
+### Uniform Resource Locator (URL)
 
 ### Web Server
 
