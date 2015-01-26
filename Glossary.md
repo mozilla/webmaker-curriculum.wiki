@@ -1,4 +1,6 @@
-_Please do add to and update this as a shared resource for the Webmaker community. If you've been confused by a term and now know what it means, this is the perfect place to explain it to others!_
+_Please do add to and update this as a shared resource for the Webmaker community. If you've been confused by a term and now know what it means, this is the perfect place to explain it to others! Feel free to dump terms in the *To add:* section at the bottom of this page!_
+
+-----
 
 ### Command Line Interface (CLI)
 A command line (or 'command prompt') is in many respects the opposite of a Graphical User Interface (GUI). The CLI is a terminal window on your device where you can interact with a computer at a more fundamental level than the GUI. An example is the difference between going to a website using a browser to see if it's working, versus sending a [Ping](#ping) via a command line to see if it's available.
