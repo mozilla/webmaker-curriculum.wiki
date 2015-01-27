@@ -9,6 +9,7 @@ A command line (or 'command prompt') is in many respects the opposite of a Graph
 Creative Commons licenses allow those creating digital artefacts to choose under what conditions their work can be remixed. There are different kinds of licenses, some more permissive and some more restrictive. An up-to-date list of these, along with a guided license chooser can be found at [creativecommons.org](http://creativecommons.org)
 
 ### Domain Name System (DNS)
+The Domain Name System, or DNS, is the way that **URLs** are translated into **IP addresses**. This allows words, easily understandable by humans, to be converted into numbers, which are more easily understood by computers. 
 
 ### Hop
 Within a network of computers, a hop is one part of the path a data [packet](#packet) takes between its source and destination. For example, a data packet may be sent from a computer to a router, on to the [ISP](#) and then to the [DNS](#) to be resolved into an [IP address](#). This happens every time a user types in the [URL](#) of a website and connects to the [web server](#) providing the resource. To see how many hops it takes to get from the source to the destination, a [traceroute](#) program can be used.
@@ -41,6 +42,7 @@ Traceroute is a diagnostic tool for displaying the route that a **packet** of da
 A Uniform Resource Locator, or URL, is also known as a web address. This is what you see when you visit a website - for example, [https://mozilla.org](https://mozilla.org). These are translated into **IP addresses** that computers can understand by **DNS**.
 
 ### Web Server
+A web server is a computer that hosts websites and other services via the Internet. 
 
 ----
 
