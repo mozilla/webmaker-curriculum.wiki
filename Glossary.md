@@ -15,12 +15,14 @@ Within a network of computers, a hop is one part of the path a data [packet](#pa
 
 ### Internet Service Provider (ISP)
 
-### IP Address
+### Internet Protocol (IP) address
+An IP address is a numerical label given to each device on a computer network. This may be your **Local Area Network (LAN)** or the Internet. IP addresses are given to everything from computers to printers to mobile devices such as printers. An example of how these are used is when **routers** send data coming from the internet to the correct device based on its IP address.
 
 ### Local Area Network (LAN)
+A Local Area Network, or LAN connects devices together within a particular area. For example, if you have a **router** in your home then that has a LAN. These can be more or less complicated; some LANs are huge and cover entire organisations or university campuses.
 
 ### Packet
-A packet of data is a formatted unit of data to be sent across a network. Packet-based networks are more efficient than bit-stream networks as packets can be shared among users. Each packet contains two types of data: control information and user data. An example of this would be the URL or IP address of a search engine _(the control information)_ and your search term _(the user data)_.
+A packet is a formatted unit of data to be sent across a network. Packet-based networks are more efficient than bit-stream networks as packets can be shared among users. Each packet contains two types of data: control information and user data. An example of this would be the URL or IP address of a search engine _(the control information)_ and your search term _(the user data)_.
 
 ### Ping
 Users and software programs can send a ping to an [IP address](#) on a network. This can be used to judge the speed of a network connection, or to see whether the machine / website / resource at the IP address is currently available. A packet of data is sent between one *IP address* (normally the user's device) and another device on the network (normally a website). If this happens quickly, then the connection is said to have _low latency_. This is important for many types of realtime applications, including online games.
