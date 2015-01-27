@@ -14,6 +14,7 @@ Creative Commons licenses allow those creating digital artefacts to choose under
 Within a network of computers, a hop is one part of the path a data [packet](#packet) takes between its source and destination. For example, a data packet may be sent from a computer to a router, on to the [ISP](#) and then to the [DNS](#) to be resolved into an [IP address](#). This happens every time a user types in the [URL](#) of a website and connects to the [web server](#) providing the resource. To see how many hops it takes to get from the source to the destination, a [traceroute](#) program can be used.
 
 ### Internet Service Provider (ISP)
+"An Internet Service Provider (ISP) is an organization that provides services for accessing, using, or participating in the Internet" (Wikipedia). Having a **router** in your home or business allows computers to talk to each other on the **LAN** but to connect to the Internet your router will also need to connect via an ISP.
 
 ### Internet Protocol (IP) address
 An IP address is a numerical label given to each device on a computer network. This may be your **Local Area Network (LAN)** or the Internet. IP addresses are given to everything from computers to printers to mobile devices such as printers. An example of how these are used is when **routers** send data coming from the internet to the correct device based on its IP address.
@@ -31,10 +32,13 @@ Users and software programs can send a ping to an [IP address](#) on a network. 
 A remix is when an existing artefact is taken and altered in some way. This can be done in a very subtle, barely noticeable way, such as when someone takes some text and changes a few words. It can also be done in a dramatic way, for example when several images are combined together using filters and other artistic techniques. Any kind of media can be remixed. Related: *Creative Commons licenses*.
 
 ### Router
+A router moves data packets between computer networks. The most common example of this is when data coming from the Internet via an **ISP** is sent to a particular device based on its **IP address**
 
 ### Traceroute
+Traceroute is a diagnostic tool for displaying the route that a **packet** of data has taken across a network. It is useful for finding **hops** and measuring **ping** times between the source and destination.
 
 ### Uniform Resource Locator (URL)
+A Uniform Resource Locator, or URL, is also known as a web address. This is what you see when you visit a website - for example, [https://mozilla.org](https://mozilla.org). These are translated into **IP addresses** that computers can understand by **DNS**.
 
 ### Web Server
 
