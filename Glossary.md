@@ -1,4 +1,4 @@
-_Please do add to and update this as a shared resource for the Webmaker community. If you've been confused by a term and now know what it means, this is the perfect place to explain it to others! Feel free to dump terms in the **To add:** section at the bottom of this page!_
+_Please add to and update this as a shared resource for the Webmaker community. If you've been confused by a term and now know what it means, this is the perfect place to explain it to others! Feel free to dump terms in the **To add:** section at the bottom of this page!_
 
 -----
 
