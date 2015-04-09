@@ -64,6 +64,17 @@ HTTP, HTTPS, FTP and email protocols
 | Programming Languages | [Coding /Scripting](https://webmaker.org/en-US/resources/literacy/weblit-CodingScripting) |
 
 
+# Mapping GCSE to Webmaker Activities
+
+| GCSE  | Web Maker Activities |
+|---------|----------------|
+| Algorithms & Programming concepts | Quacking Javascript (coming soon)  |
+| Data Types, Digital Data and Boolean Logic | Quacking Javascript (coming soon), [Javascript for Cats] (http://jsforcats.com/), [Code Combat] (http://codecombat.com/), [MDN Javascript](https://developer.mozilla.org/en/learn/javascript) |
+| Hardware & Software | |
+| Networks and Internet | [Ping Kong]http://mozilla.github.io/webmaker-curriculum/WebLiteracyBasics-I/session01-pingkong.html), [Understanding Composting for the Web](http://mozilla.github.io/webmaker-curriculum/WebLiteracyBasics-I/session02-puzzlebox.html)  |
+| Security and Society | [Understanding credibility]http://mozilla.github.io/webmaker-curriculum/WebLiteracyBasics-I/session01-kraken.html) , [Hack the News](http://mozilla.github.io/webmaker-curriculum/WebLiteracyBasics-I/session02-hackthenews.html), [Understanding Open Practices ](http://mozilla.github.io/webmaker-curriculum/WebLiteracyBasics-I/session03-chef.html)    |
+| Programming Languages | [Understanding Composting for the Web](http://mozilla.github.io/webmaker-curriculum/WebLiteracyBasics-I/session02-puzzlebox.html)   |
+
 # Curriculum & Application in Examination Specifications 
   
 ### AQA
@@ -87,8 +98,6 @@ This section lists example controlled assessments.
 ### [AQA: 4512/1 Practical Programming - Computer gaming application](http://filestore.aqa.org.uk/subjects/AQA-GCSE-COMPSCI-W-SCA2.PDF)
  
 
-###  J275 OCR Unit A453 - Programming project 
-
-[ J275 OCR Unit A453 - Programming project ](http://www.ocr.org.uk/Images/81943-unit-a453-programming-project-controlled-specimen.pdf)
+### [ J275 OCR Unit A453 - Programming project ](http://www.ocr.org.uk/Images/81943-unit-a453-programming-project-controlled-specimen.pdf)
 ### [ J275 OCR Unit A452 - investigation](http://www.ocr.org.uk/Images/81942-unit-a452-current-trends-in-computing-controlled-specimen.pdf)
 
