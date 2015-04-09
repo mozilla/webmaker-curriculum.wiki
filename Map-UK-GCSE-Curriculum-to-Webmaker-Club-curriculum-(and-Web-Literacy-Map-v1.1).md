@@ -19,7 +19,7 @@ The headings are created here to help the mapping process and may change.
  2. input, processing and output
 * how particular programs and algorithms work
 
-## Data types, representing digital data and Boolean Logic
+## Data types, digital data and Boolean Logic
 * the concept of data type, including integer, Boolean, real, character and string,
 and data structures, including records and one- and two-dimensional arrays
 * representation of numbers in binary and hexadecimal; conversion between these and decimal; binary addition and shifts
@@ -47,28 +47,22 @@ HTTP, HTTPS, FTP and email protocols
 ## Security and Society
 * cyber security: forms of attack (based on technical weaknesses and behaviour), methods of identifying vulnerabilities, and ways to protect software systems (during design, creation, testing, and use)
 * the ethical, legal and environmental impacts of digital technology on wider society, including issues of privacy and cyber security
+
+## Programming Languages
 * characteristics and purpose of different levels of programming language, including low-level language
 
-# Skills
-
-GCSE specifications must require students to develop the following skills:
-
-* take a systematic approach to problem solving including the use of decomposition and abstraction, and make use of conventions including pseudo code and flowcharts
-* design, write, test and refine programs, using one or more high-level programming language with a textual program definition, either to a specification or to solve a problem
-* use appropriate security techniques, including validation and authentication
-* evaluate the fitness for purpose of algorithms in meeting requirements efficiently using logical reasoning and test data 
-* use abstraction effectively to 
- 1. model selected aspects of the external world in a program
- 2. to appropriately structure programs into modular parts with clear, well-
-documented interfaces
-* apply computing-related mathematics
 
 # Mapping GCSE to Web Literacies 
 
 | GCSE  | Web Literacies |
 |---------|----------------|
-| field 1 | something      |
-| field 2 | something else |
+| Algorithms & Programming concepts | something      |
+| Data Types, Digital Data and Boolean Logic | something else |
+| Hardware & Software | something else |
+| Networks and Internet | something else |
+| Security and Society | something else |
+| Programming Languages | something else |
+
 
 # Curriculum & Application in Examination Specifications 
   
