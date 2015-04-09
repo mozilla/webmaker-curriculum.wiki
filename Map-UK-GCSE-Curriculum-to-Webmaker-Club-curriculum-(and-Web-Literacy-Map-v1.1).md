@@ -52,9 +52,9 @@ HTTP, HTTPS, FTP and email protocols
 * characteristics and purpose of different levels of programming language, including low-level language
 
 
-# Mapping GCSE to Web Literacies 
+# Mapping GCSE to Web Literacy Map
 
-| GCSE  | Web Literacies |
+| GCSE  | Web Literacy Map |
 |---------|----------------|
 | Algorithms & Programming concepts | [Coding /Scripting](https://webmaker.org/en-US/resources/literacy/weblit-CodingScripting)    |
 | Data Types, Digital Data and Boolean Logic |  |
