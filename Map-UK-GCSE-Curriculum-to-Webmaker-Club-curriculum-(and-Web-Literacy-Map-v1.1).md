@@ -6,16 +6,44 @@ In the UK a new GCSE qualification is being taught in Computing / Computer Scien
 
 Browser-based coding is not only descriptive, it can be used to teach all of the programming concepts in the curriculum via Javascript. Beyond this, Webmaker resources also provide a large range of activities to create engaging ways of exploring digital literacy strands of the curriculum. 
 
-This wiki page aims to quickly map some of the curriculum elements to Webmaker tools and existing activities.   
+This wiki page aims to quickly map some of the curriculum elements to Webmaker tools and existing activities. The following headings are from the  [latest official publication on GCSE Computing.](https://www.gov.uk/government/publications/gcse-computer-science)  
 
-## Computing Fundamentals / Theory / Exam
+# Knowledge and understanding
 
-### Networks, Internet, Programming, Data, 
 
-Input here --> [
-Tables with links are tricky to make user friendly here so moving to gdocs.]( https://docs.google.com/document/d/1puRpCq5RxMQNegLf7Kh_gtvaebwYAPvULSdA4gIKEpQ/edit#)
+* standard algorithms, including binary search and merge sort
+* following and writing algorithms to solve problems including
+* sequence, selection and iteration
+* input, processing and output
+* how particular programs and algorithms work
+* the concept of data type, including integer, Boolean, real, character and string,
+and data structures, including records and one- and two-dimensional arrays
+* representation of numbers in binary and hexadecimal; conversion between these
+and decimal; binary addition and shifts
+* representation of text, sound, and graphics inside computers
+* Boolean logic using AND, OR and NOT, combinations of these, and the
+application of logical operators in appropriate truth tables to solve problems
+* the purpose and functionality of systems software, including the operating system
+and utility software
+* characteristics of systems architectures, including
 
-## Curriculum / Exam Specs 
+* CPU architecture, including Von Neumann and the role of the components
+of the CPU in the fetch-execute cycle
+* main and contemporary secondary storage and ways of storing data on
+devices including magnetic, optical and solid state
+* data capacity and calculation of data capacity requirements
+* hardware components and embedded systems
+networks and the importance of:
+* connectivity, both wired and wireless
+* types of network
+* common network topologies
+* network security
+
+
+
+
+
+# Curriculum & Application in Examination Specifications 
   
 ### AQA
 
@@ -28,10 +56,6 @@ Tables with links are tricky to make user friendly here so moving to gdocs.]( ht
 [OCR GSCE spec](http://www.ocr.org.uk/Images/72936-specification.pdf)
 
 [OCR GCSE Overview inc past papers ](http://www.ocr.org.uk/qualifications/gcse-computing-j275-from-2012/)
-
-  
-
-
 
 ## Controlled Assessments
 
