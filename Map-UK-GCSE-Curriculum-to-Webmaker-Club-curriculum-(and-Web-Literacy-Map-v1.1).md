@@ -27,13 +27,12 @@ application of logical operators in appropriate truth tables to solve problems
 and utility software
 * characteristics of systems architectures, including
 
-* CPU architecture, including Von Neumann and the role of the components
-of the CPU in the fetch-execute cycle
-* main and contemporary secondary storage and ways of storing data on
-devices including magnetic, optical and solid state
-* data capacity and calculation of data capacity requirements
-* hardware components and embedded systems
-networks and the importance of:
+1. CPU architecture, including Von Neumann and the role of the components of the CPU in the fetch-execute cycle
+2. main and contemporary secondary storage and ways of storing data on devices including magnetic, optical and solid state
+3. data capacity and calculation of data capacity requirements
+4. hardware components and embedded systems
+
+* networks and the importance of:
 * connectivity, both wired and wireless
 * types of network
 * common network topologies
