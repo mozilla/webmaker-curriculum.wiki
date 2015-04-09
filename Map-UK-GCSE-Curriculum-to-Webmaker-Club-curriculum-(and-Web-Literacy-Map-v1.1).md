@@ -13,8 +13,8 @@ This wiki page aims to quickly map some of the curriculum elements to Webmaker t
 
 * standard algorithms, including binary search and merge sort
 * following and writing algorithms to solve problems including
-* sequence, selection and iteration
-* input, processing and output
+ 1. sequence, selection and iteration
+ 2. input, processing and output
 * how particular programs and algorithms work
 * the concept of data type, including integer, Boolean, real, character and string,
 and data structures, including records and one- and two-dimensional arrays
@@ -26,20 +26,42 @@ application of logical operators in appropriate truth tables to solve problems
 * the purpose and functionality of systems software, including the operating system
 and utility software
 * characteristics of systems architectures, including
-
  1. CPU architecture, including Von Neumann and the role of the components of the CPU in the fetch-execute cycle
  2. main and contemporary secondary storage and ways of storing data on devices including magnetic, optical and solid state
  3. data capacity and calculation of data capacity requirements
  4. hardware components and embedded systems
 
 * networks and the importance of:
-* connectivity, both wired and wireless
-* types of network
-* common network topologies
-* network security
+ 1. connectivity, both wired and wireless
+ 2. types of network
+ 3. common network topologies
+ 4. network security
+ 5. The concept of networking protocols, including Ethernet, Wi-Fi, TCP/IP,
+HTTP, HTTPS, FTP and email protocols
+ 6. layers
 
+* cyber security: forms of attack (based on technical weaknesses and behaviour), methods of identifying vulnerabilities, and ways to protect software systems (during design, creation, testing, and use)
+* the ethical, legal and environmental impacts of digital technology on wider society, including issues of privacy and cyber security
+* characteristics and purpose of different levels of programming language, including low-level language
 
+# Skills
 
+GCSE specifications must require students to develop the following skills:
+
+* take a systematic approach to problem solving including the use of
+decomposition and abstraction, and make use of conventions including pseudo
+code and flowcharts
+* design, write, test and refine programs, using one or more high-level
+programming language with a textual program definition, either to a specification
+or to solve a problem
+* use appropriate security techniques, including validation and authentication
+* evaluate the fitness for purpose of algorithms in meeting requirements efficiently
+using logical reasoning and test data 
+* use abstraction effectively to 
+ 1.model selected aspects of the external world in a program
+ 2. to appropriately structure programs into modular parts with clear, well-
+documented interfaces
+* apply computing-related mathematics
 
 
 # Curriculum & Application in Examination Specifications 
