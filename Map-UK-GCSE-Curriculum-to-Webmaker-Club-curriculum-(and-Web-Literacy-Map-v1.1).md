@@ -93,11 +93,11 @@ HTTP, HTTPS, FTP and email protocols
 
 This section lists example controlled assessments. 
 
-### [AQA: 4512/1 Practical Programming - Computer gaming application](http://filestore.aqa.org.uk/subjects/AQA-GCSE-COMPSCI-W-SCA2.PDF)
+ [AQA: 4512/1 Practical Programming - Computer gaming application](http://filestore.aqa.org.uk/subjects/AQA-GCSE-COMPSCI-W-SCA2.PDF)
  
-### [AQA: 4512/1 Practical Programming - Computer gaming application](http://filestore.aqa.org.uk/subjects/AQA-GCSE-COMPSCI-W-SCA2.PDF)
+[AQA: 4512/1 Practical Programming - Computer gaming application](http://filestore.aqa.org.uk/subjects/AQA-GCSE-COMPSCI-W-SCA2.PDF)
  
 
-### [ J275 OCR Unit A453 - Programming project ](http://www.ocr.org.uk/Images/81943-unit-a453-programming-project-controlled-specimen.pdf)
-### [ J275 OCR Unit A452 - investigation](http://www.ocr.org.uk/Images/81942-unit-a452-current-trends-in-computing-controlled-specimen.pdf)
+[ J275 OCR Unit A453 - Programming project ](http://www.ocr.org.uk/Images/81943-unit-a453-programming-project-controlled-specimen.pdf)
+[ J275 OCR Unit A452 - investigation](http://www.ocr.org.uk/Images/81942-unit-a452-current-trends-in-computing-controlled-specimen.pdf)
 
