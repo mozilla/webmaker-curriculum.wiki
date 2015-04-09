@@ -6,30 +6,35 @@ In the UK a new GCSE qualification is being taught in Computing / Computer Scien
 
 Browser-based coding is not only descriptive, it can be used to teach all of the programming concepts in the curriculum via Javascript. Beyond this, Webmaker resources also provide a large range of activities to create engaging ways of exploring digital literacy strands of the curriculum. 
 
-This wiki page aims to quickly map some of the curriculum elements to Webmaker tools and existing activities. The following headings are from the  [latest official publication on GCSE Computing.](https://www.gov.uk/government/publications/gcse-computer-science)  
+This wiki page aims to quickly map some of the curriculum elements to Webmaker tools and existing activities. The following content is from the  [latest official publication on GCSE Computing.](https://www.gov.uk/government/publications/gcse-computer-science). 
+
+The headings are created here to help the mapping process and may change. 
 
 # Knowledge and understanding
 
+## Algorithms & Programming concepts
 * standard algorithms, including binary search and merge sort
 * following and writing algorithms to solve problems including
  1. sequence, selection and iteration
  2. input, processing and output
 * how particular programs and algorithms work
+
+## Data types, representing digital data and Boolean Logic
 * the concept of data type, including integer, Boolean, real, character and string,
 and data structures, including records and one- and two-dimensional arrays
-* representation of numbers in binary and hexadecimal; conversion between these
-and decimal; binary addition and shifts
+* representation of numbers in binary and hexadecimal; conversion between these and decimal; binary addition and shifts
 * representation of text, sound, and graphics inside computers
-* Boolean logic using AND, OR and NOT, combinations of these, and the
-application of logical operators in appropriate truth tables to solve problems
-* the purpose and functionality of systems software, including the operating system
-and utility software
+* Boolean logic using AND, OR and NOT, combinations of these, and the application of logical operators in appropriate truth tables to solve problems
+
+## Hardware & Software
+* the purpose and functionality of systems software, including the operating system and utility software
 * characteristics of systems architectures, including
  1. CPU architecture, including Von Neumann and the role of the components of the CPU in the fetch-execute cycle
  2. main and contemporary secondary storage and ways of storing data on devices including magnetic, optical and solid state
  3. data capacity and calculation of data capacity requirements
  4. hardware components and embedded systems
 
+## Networks and Internet
 * networks and the importance of:
  1. connectivity, both wired and wireless
  2. types of network
@@ -39,6 +44,7 @@ and utility software
 HTTP, HTTPS, FTP and email protocols
  6. layers
 
+## Security and Society
 * cyber security: forms of attack (based on technical weaknesses and behaviour), methods of identifying vulnerabilities, and ways to protect software systems (during design, creation, testing, and use)
 * the ethical, legal and environmental impacts of digital technology on wider society, including issues of privacy and cyber security
 * characteristics and purpose of different levels of programming language, including low-level language
@@ -47,15 +53,10 @@ HTTP, HTTPS, FTP and email protocols
 
 GCSE specifications must require students to develop the following skills:
 
-* take a systematic approach to problem solving including the use of
-decomposition and abstraction, and make use of conventions including pseudo
-code and flowcharts
-* design, write, test and refine programs, using one or more high-level
-programming language with a textual program definition, either to a specification
-or to solve a problem
+* take a systematic approach to problem solving including the use of decomposition and abstraction, and make use of conventions including pseudo code and flowcharts
+* design, write, test and refine programs, using one or more high-level programming language with a textual program definition, either to a specification or to solve a problem
 * use appropriate security techniques, including validation and authentication
-* evaluate the fitness for purpose of algorithms in meeting requirements efficiently
-using logical reasoning and test data 
+* evaluate the fitness for purpose of algorithms in meeting requirements efficiently using logical reasoning and test data 
 * use abstraction effectively to 
  1. model selected aspects of the external world in a program
  2. to appropriately structure programs into modular parts with clear, well-
