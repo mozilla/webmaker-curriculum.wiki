@@ -71,8 +71,8 @@ HTTP, HTTPS, FTP and email protocols
 | Algorithms & Programming concepts | Quacking Javascript (coming soon)  |
 | Data Types, Digital Data and Boolean Logic | Quacking Javascript (coming soon), [Javascript for Cats] (http://jsforcats.com/), [Code Combat] (http://codecombat.com/), [MDN Javascript](https://developer.mozilla.org/en/learn/javascript) |
 | Hardware & Software | |
-| Networks and Internet | [Ping Kong]http://mozilla.github.io/webmaker-curriculum/WebLiteracyBasics-I/session01-pingkong.html), [Understanding Composting for the Web](http://mozilla.github.io/webmaker-curriculum/WebLiteracyBasics-I/session02-puzzlebox.html)  |
-| Security and Society | [Understanding credibility]http://mozilla.github.io/webmaker-curriculum/WebLiteracyBasics-I/session01-kraken.html) , [Hack the News](http://mozilla.github.io/webmaker-curriculum/WebLiteracyBasics-I/session02-hackthenews.html), [Understanding Open Practices ](http://mozilla.github.io/webmaker-curriculum/WebLiteracyBasics-I/session03-chef.html)    |
+| Networks and Internet | [Ping Kong](http://mozilla.github.io/webmaker-curriculum/WebLiteracyBasics-I/session01-pingkong.html), [Understanding Composting for the Web](http://mozilla.github.io/webmaker-curriculum/WebLiteracyBasics-I/session02-puzzlebox.html)  |
+| Security and Society | [Understanding credibility](http://mozilla.github.io/webmaker-curriculum/WebLiteracyBasics-I/session01-kraken.html) , [Hack the News](http://mozilla.github.io/webmaker-curriculum/WebLiteracyBasics-I/session02-hackthenews.html), [Understanding Open Practices ](http://mozilla.github.io/webmaker-curriculum/WebLiteracyBasics-I/session03-chef.html)    |
 | Programming Languages | [Understanding Composting for the Web](http://mozilla.github.io/webmaker-curriculum/WebLiteracyBasics-I/session02-puzzlebox.html)   |
 
 # Curriculum & Application in Examination Specifications 
