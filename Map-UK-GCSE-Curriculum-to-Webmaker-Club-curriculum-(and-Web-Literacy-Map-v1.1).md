@@ -56,12 +56,12 @@ HTTP, HTTPS, FTP and email protocols
 
 | GCSE  | Web Literacies |
 |---------|----------------|
-| Algorithms & Programming concepts | something      |
-| Data Types, Digital Data and Boolean Logic | something else |
-| Hardware & Software | something else |
-| Networks and Internet | something else |
-| Security and Society | something else |
-| Programming Languages | something else |
+| Algorithms & Programming concepts | [Coding /Scripting](https://webmaker.org/en-US/resources/literacy/weblit-CodingScripting)    |
+| Data Types, Digital Data and Boolean Logic |  |
+| Hardware & Software | |
+| Networks and Internet | [Web mechanics](https://webmaker.org/en-US/resources/literacy/weblit-WebMechanics) , [Infrastructure](https://webmaker.org/en-US/resources/literacy/weblit-Infrastructure)  |
+| Security and Society | [Security](https://webmaker.org/en-US/resources/literacy/weblit-Security) , [Privacy](https://webmaker.org/en-US/resources/literacy/weblit-Privacy) |
+| Programming Languages | [Coding /Scripting](https://webmaker.org/en-US/resources/literacy/weblit-CodingScripting) |
 
 
 # Curriculum & Application in Examination Specifications 
