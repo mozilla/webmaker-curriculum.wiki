@@ -60,7 +60,7 @@ HTTP, HTTPS, FTP and email protocols
 | Data Types, Digital Data and Boolean Logic |  |
 | Hardware & Software | |
 | Networks and Internet | [Web mechanics](https://webmaker.org/en-US/resources/literacy/weblit-WebMechanics) , [Infrastructure](https://webmaker.org/en-US/resources/literacy/weblit-Infrastructure)  |
-| Security and Society | [Security](https://webmaker.org/en-US/resources/literacy/weblit-Security) , [Privacy](https://webmaker.org/en-US/resources/literacy/weblit-Privacy) |
+| Security and Society | [Security](https://webmaker.org/en-US/resources/literacy/weblit-Security) , [Privacy](https://webmaker.org/en-US/resources/literacy/weblit-Privacy), [Sharing](https://webmaker.org/en-US/resources/literacy/weblit-Sharing), [Collaborating](https://webmaker.org/en-US/resources/literacy/weblit-Collaborating), [Community Participation](https://webmaker.org/en-US/resources/literacy/weblit-Community), [Open Practices](https://webmaker.org/en-US/resources/literacy/weblit-OpenPractices)  |
 | Programming Languages | [Coding /Scripting](https://webmaker.org/en-US/resources/literacy/weblit-CodingScripting) |
 
 
