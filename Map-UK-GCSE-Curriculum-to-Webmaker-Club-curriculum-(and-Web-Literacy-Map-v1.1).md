@@ -62,9 +62,9 @@ using logical reasoning and test data
 documented interfaces
 * apply computing-related mathematics
 
-# Mapping 
+# Mapping GCSE to Web Literacies 
 
-| Header  | Another header |
+| GCSE  | Web Literacies |
 |---------|----------------|
 | field 1 | something      |
 | field 2 | something else |
