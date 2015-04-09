@@ -57,7 +57,7 @@ HTTP, HTTPS, FTP and email protocols
 | GCSE  | Web Literacy Map |
 |---------|----------------|
 | Algorithms & Programming concepts | [Coding /Scripting](https://webmaker.org/en-US/resources/literacy/weblit-CodingScripting)    |
-| Data Types, Digital Data and Boolean Logic |  |
+| Data Types, Digital Data and Boolean Logic | [Coding /Scripting](https://webmaker.org/en-US/resources/literacy/weblit-CodingScripting)  |
 | Hardware & Software | |
 | Networks and Internet | [Web mechanics](https://webmaker.org/en-US/resources/literacy/weblit-WebMechanics) , [Infrastructure](https://webmaker.org/en-US/resources/literacy/weblit-Infrastructure)  |
 | Security and Society | [Security](https://webmaker.org/en-US/resources/literacy/weblit-Security) , [Privacy](https://webmaker.org/en-US/resources/literacy/weblit-Privacy), [Sharing](https://webmaker.org/en-US/resources/literacy/weblit-Sharing), [Collaborating](https://webmaker.org/en-US/resources/literacy/weblit-Collaborating), [Community Participation](https://webmaker.org/en-US/resources/literacy/weblit-Community), [Open Practices](https://webmaker.org/en-US/resources/literacy/weblit-OpenPractices)  |
