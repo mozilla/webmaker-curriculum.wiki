@@ -10,7 +10,6 @@ This wiki page aims to quickly map some of the curriculum elements to Webmaker t
 
 # Knowledge and understanding
 
-
 * standard algorithms, including binary search and merge sort
 * following and writing algorithms to solve problems including
  1. sequence, selection and iteration
@@ -58,11 +57,17 @@ or to solve a problem
 * evaluate the fitness for purpose of algorithms in meeting requirements efficiently
 using logical reasoning and test data 
 * use abstraction effectively to 
- 1.model selected aspects of the external world in a program
+ 1. model selected aspects of the external world in a program
  2. to appropriately structure programs into modular parts with clear, well-
 documented interfaces
 * apply computing-related mathematics
 
+# Mapping 
+
+| Header  | Another header |
+|---------|----------------|
+| field 1 | something      |
+| field 2 | something else |
 
 # Curriculum & Application in Examination Specifications 
   
