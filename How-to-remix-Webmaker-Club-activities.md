@@ -9,7 +9,7 @@ Context is extremely important to learners, especially if they're showing up for
 Remixing other people's work also allows you to make it *better*. You can stand on the shoulders of others who are interested in similar outcomes to you. Instead of starting from scratch, you can get a head-start by using and building upon their work.
 
 ## How do I get started remixing?
-There are many ways to create your first remix. Let's use the example of the [Reading the Web: Credibility](https://mozilla.github.io/webmaker-curriculum/WebLiteracyBasics-I/session01-credibility.html) session (itself a remix of [MOUSE's Kraken the Code activity](https://katermouse.makes.org/thimble/LTc4OTExODk3Ng==/kraken-the-code-activity)). 
+There are many ways to create your first remix. Let's use the example of the [Reading the Web: Credibility](http://mozilla.github.io/webmaker-curriculum/WebLiteracyBasics-I/session01-kraken.html) session (itself a remix of [MOUSE's Kraken the Code activity](https://katermouse.makes.org/thimble/LTc4OTExODk3Ng==/kraken-the-code-activity)). 
 
 ### Option 1: Fork (preferred)
 * Click on the **View on GitHub** link at the top-right of the session/activity page
